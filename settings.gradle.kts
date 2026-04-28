@@ -5,6 +5,8 @@ rootProject.name = "IntelliJ Platform Plugin Template"
 pluginManagement {
     plugins {
         id("org.jetbrains.kotlin.jvm") version "2.1.20"
+        id("org.jetbrains.kotlin.plugin.compose") version "2.1.20"
+        id("org.jetbrains.compose") version "1.7.3"
         id("org.jetbrains.changelog") version "2.5.0"
     }
 }
